@@ -22,4 +22,4 @@ a database, a language, a CPU and a cluster.
 - [QuietMap](https://github.com/O1Wg/QuietMap) – a walking map that finds the route that feels right, not only the fastest (a hackathon demo with simulated data)
 
 ## Elsewhere
-[dailybrief.cc](https://dailybrief.cc) · [Medium](https://medium.com/@Ahmedwrote)
+[Before the River Freezes](https://beforetheriver.com) (my novel, chapter by chapter) · [dailybrief.cc](https://dailybrief.cc) · [Medium](https://medium.com/@Ahmedwrote)
