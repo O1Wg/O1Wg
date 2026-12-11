@@ -1,4 +1,4 @@
-<img src="assets/laboratory.svg" alt="Ahmed Alharbi — Building things I want to understand. Systems, backend, data." width="100%">
+<img src="assets/banner-2026.svg" alt="Ahmed Alharbi — Building things I want to understand. Systems, backend, data." width="100%">
 
 CS student at PMAU in Riyadh. Learning through Tuwaiq and Holberton.
 
