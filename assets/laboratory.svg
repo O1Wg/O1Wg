@@ -1,18 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-labelledby="title desc">
-<title id="title">Ahmed Alharbi — Personal laboratory</title>
-<desc id="desc">Building things I want to understand. Systems, backend, data.</desc>
-<rect width="900" height="260" rx="6" fill="#141414"/>
-<path d="M36 32H864 M36 228H864" stroke="#484139"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="252" viewBox="0 0 900 252" role="img" aria-labelledby="title desc">
+<title id="title">Ahmed Alharbi — O1WG / EST. 2026</title>
+<desc id="desc">Building things I want to understand. Systems, backend, data. Three layers represent the shell, database, and web server.</desc>
+<rect width="900" height="252" rx="6" fill="#141414"/>
+<path d="M34 33H866 M34 219H866" stroke="#484139"/>
 <g font-family="monospace">
-<text x="38" y="60" font-size="15" letter-spacing="3" fill="#D58049">O1WG / PERSONAL LABORATORY</text>
-<text x="34" y="124" font-size="48" font-weight="bold" fill="#E8DFCC">Ahmed Alharbi</text>
-<text x="38" y="164" font-size="20" fill="#E8DFCC">Building things I want to understand.</text>
-<text x="38" y="204" font-size="14" letter-spacing="2" fill="#A39D91">SYSTEMS / BACKEND / DATA</text>
+<text x="37" y="61" font-size="15" letter-spacing="4" fill="#D58049">O1WG / EST. 2026</text>
+<text x="34" y="120" font-size="46" font-weight="bold" fill="#E8DFCC">Ahmed Alharbi</text>
+<text x="37" y="159" font-size="19" fill="#E8DFCC">Building things I want to understand.</text>
+<text x="37" y="196" font-size="14" letter-spacing="2.6" fill="#A39D91">SYSTEMS / BACKEND / DATA</text>
 </g>
-<g transform="translate(717 96)" stroke-width="2" stroke-linejoin="round">
-<path d="M0 78L54 53L108 78L54 103Z" fill="#141414" stroke="#82796C"/>
-<path d="M0 52L54 27L108 52L54 77Z" fill="#141414" stroke="#82796C"/>
-<path d="M0 26L54 1L108 26L54 51Z" fill="#141414" stroke="#82796C"/>
-<path d="M0 0L54 -25L108 0L54 25Z" fill="#C56B36" stroke="#C56B36"/>
+<g transform="translate(715 86)" stroke-width="1.7" stroke-linejoin="round">
+<path d="M0 66L53 41L106 66L53 91Z" fill="#141414" stroke="#82796C"/>
+<path d="M0 33L53 8L106 33L53 58Z" fill="#141414" stroke="#82796C"/>
+<path d="M0 0L53 -25L106 0L53 25Z" fill="#C56B36" stroke="#C56B36"/>
 </g>
 </svg>
