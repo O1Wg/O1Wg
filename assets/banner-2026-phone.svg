@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="208" viewBox="0 0 320 208" role="img" aria-labelledby="title desc">
+<title id="title">Ahmed Alharbi — O1WG / EST. 2026</title>
+<desc id="desc">Building things I want to understand. Systems, backend, data. Three layers represent the shell, database, and web server.</desc>
+<rect width="320" height="208" rx="6" fill="#141414"/>
+<path d="M16 18H304 M16 190H304" stroke="#484139"/>
+<g font-family="ui-monospace, Menlo, Consolas, monospace">
+<text x="17" y="43" font-size="12" letter-spacing="3" fill="#D58049">O1WG / EST. 2026</text>
+<text x="15" y="84" font-size="37" font-weight="bold" fill="#E8DFCC">Ahmed</text>
+<text x="15" y="122" font-size="37" font-weight="bold" fill="#E8DFCC">Alharbi</text>
+<text x="17" y="151" font-size="12.5" fill="#E8DFCC">Building things I want to understand.</text>
+<text x="17" y="174" font-size="11" letter-spacing="1.6" fill="#A39D91">SYSTEMS / BACKEND / DATA</text>
+</g>
+<g transform="translate(229 58) scale(.7)" stroke-width="2" stroke-linejoin="round">
+<path d="M0 66L53 41L106 66L53 91Z" fill="#141414" stroke="#82796C"/>
+<path d="M0 33L53 8L106 33L53 58Z" fill="#141414" stroke="#82796C"/>
+<path d="M0 0L53 -25L106 0L53 25Z" fill="#C56B36" stroke="#C56B36"/>
+</g>
+</svg>
