@@ -7,8 +7,8 @@ CS student at PMAU in Riyadh. Learning through Tuwaiq and Holberton.
 [Machine](https://github.com/O1Wg/machine) is my project to understand three fundamental systems by building them from scratch.
 
 - [Sadaf](https://github.com/O1Wg/machine-shell) — a Unix shell in C.
-- Database — storage, queries and indexing.
-- [Web server](https://github.com/O1Wg/machine-server) — HTTP and networking.
+- [Fihris](https://github.com/O1Wg/machine-database) — a database: storage, queries and indexing.
+- [Mudeef](https://github.com/O1Wg/machine-server) — a web server: HTTP and networking.
 
 ## Selected work
 
