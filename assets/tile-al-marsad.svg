@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 160">
+<rect x="5" y="1" width="390" height="158" rx="14" fill="#100f0e" stroke="#4a4036" stroke-width="2"/>
+<path fill="#ddcfb9" transform="translate(48.4 22.4) scale(0.8)" d="M10 114h164v-10h10v-34h-10v-10h-44v10h-10v10h-10v10h-6v-30h-14v40h-26v-20h-5v-10h-5v-10h-5v-10h-5v-10h-14v14h5v10h5v10h5v10h5v16h-36v-20h-14v24h10zM200 144h14v-10h5v-10h5v-10h35v-10h6v10h34v-10h6v10h34v-10h10v-104h-14v100h-26v-30h-10v-10h-34v10h-10v30h-26v-30h-14v40h-5v10h-5v10h-5zM365 114h14v-114h-14zM164 74h6v26h-56v-6h10v-10h10v-10zM289 74h6v26h-26v-26z"/>
+</svg>
