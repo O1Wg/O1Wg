@@ -7,7 +7,7 @@ CS student at PMAU in Riyadh. Learning through Tuwaiq and Holberton. Systems, ba
 
 [Machine](https://github.com/O1Wg/machine) is three fundamental systems, built from scratch so I understand them.
 
-<a href="https://github.com/O1Wg/machine-shell"><img src="assets/tile-sadaf.svg" alt="صدف" width="33.3%"></a><a href="https://github.com/O1Wg/machine-server"><img src="assets/tile-mudeef.svg" alt="مضيف" width="33.3%"></a><img src="assets/tile-fihris.svg" alt="فهرس" width="33.3%">
+<a href="https://github.com/O1Wg/machine-shell"><img src="assets/tile-sadaf.svg" alt="صدف" width="33.3%"></a><a href="https://github.com/O1Wg/machine-server"><img src="assets/tile-mudeef.svg" alt="مضيف" width="33.3%"></a><a href="https://github.com/O1Wg/machine-database"><img src="assets/tile-fihris.svg" alt="فهرس" width="33.3%"></a>
 
 **[Sadaf](https://github.com/O1Wg/machine-shell)** (صدف), *seashell* `now`<br>
 A Unix shell in C. It has a prompt. Next, it runs commands.
@@ -15,7 +15,7 @@ A Unix shell in C. It has a prompt. Next, it runs commands.
 **[Mudeef](https://github.com/O1Wg/machine-server)** (مضيف), *host* `next`<br>
 A web server. HTTP and networking.
 
-**Fihris** (فهرس), *index* `later`<br>
+**[Fihris](https://github.com/O1Wg/machine-database)** (فهرس), *index* `later`<br>
 A database. Storage, queries and indexing.
 
 ### Selected work
